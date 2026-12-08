@@ -1,9 +1,9 @@
-<svg width="1166" height="184" xmlns="http://www.w3.org/2000/svg"><desc>Generated with pacman-contribution-graph on Mon Dec 07 2026 06:31:43 GMT+0000 (Coordinated Universal Time)</desc><metadata>
+<svg width="1166" height="184" xmlns="http://www.w3.org/2000/svg"><desc>Generated with pacman-contribution-graph on Tue Dec 08 2026 09:59:13 GMT+0000 (Coordinated Universal Time)</desc><metadata>
 		<info>
 			<frames>23</frames>
 			<frameRate>5</frameRate>
 			<durationMs>4600</durationMs>
-			<generatedOn>2026-12-07T06:31:43.689Z</generatedOn>
+			<generatedOn>2026-12-08T09:59:13.966Z</generatedOn>
 		</info>
 	</metadata><rect width="100%" height="100%" fill="#0d1117"/><defs>
                 <symbol id="ghost-blinky-up" viewBox="0 0 20 20">
@@ -143,13 +143,13 @@
 			<animateTransform attributeName="transform" type="translate" 
 				dur="4600ms" repeatCount="indefinite"
 				keyTimes="0;0.408;0.4091;0.4989;0.5;0.5455;0.5909;0.6364;0.6818;0.7273;0.7727;0.8182;0.8636;0.9091;0.9545;1"
-				values="550,81;550,81;572,59;572,59;583,59;594,59;594,70;594,81;583,81;572,81;572,70;572,59;572,48;572,37;594,37;594,26"
+				values="550,81;550,81;572,59;572,59;583,59;594,59;594,70;594,81;583,81;572,81;572,70;572,59;561,59;550,59;550,81;561,81"
 				additive="replace"/><use href="#ghost-inky-up" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="4600ms" repeatCount="indefinite"
 					keyTimes="0.0000;0.0000;0.2727;1.0000"
 					values="hidden;visible;hidden;hidden" />
-			</use><use href="#ghost-inky-right" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-inky-down" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="4600ms" repeatCount="indefinite"
 					keyTimes="0.0000;0.9545;1.0000"
@@ -163,13 +163,13 @@
 			<animateTransform attributeName="transform" type="translate" 
 				dur="4600ms" repeatCount="indefinite"
 				keyTimes="0;0.8625;0.8636;0.9091;0.9545;1"
-				values="572,81;572,81;572,59;583,59;594,59;594,70"
+				values="572,81;572,81;572,59;561,59;550,59;550,70"
 				additive="replace"/><use href="#ghost-pinky-down" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="4600ms" repeatCount="indefinite"
 					keyTimes="0.0000;0.0000;0.2727;1.0000"
 					values="hidden;visible;hidden;hidden" />
-			</use><use href="#ghost-pinky-right" width="20" height="20" visibility="hidden">
+			</use><use href="#ghost-pinky-left" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="4600ms" repeatCount="indefinite"
 					keyTimes="0.0000;0.9545;1.0000"
